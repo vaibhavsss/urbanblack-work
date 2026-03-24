@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Multilingual Support Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="chat-container">
+
+    <!-- Language Selection -->
+    <div id="language-screen" class="screen active">
+        <h2>Hello! Please select your preferred language</h2>
+        <div class="lang-buttons">
+            <button onclick="setLanguage('en')">English</button>
+            <button onclick="setLanguage('hi')">हिंदी</button>
+            <button onclick="setLanguage('mr')">मराठी</button>
+        </div>
+    </div>
+
+    <!-- Chat Screen -->
+    <div id="chat-screen" class="screen">
+        
+        <div id="chat-box" class="chat-box"></div>
+
+        <!-- Quick Buttons -->
+        <div id="quick-actions" class="quick-actions"></div>
+
+        <div class="input-area">
+            <input type="text" id="user-input" placeholder="Type your message..." />
+            <button onclick="sendMessage()">Send</button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="config/api.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
